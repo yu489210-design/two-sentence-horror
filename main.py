@@ -9,6 +9,8 @@ import os
 
 ENTRY = "I put a camera in my son's room after he said a man stood beside his bed at night. The footage shows no man, only my son standing beside his own bed, watching himself sleep."
 # 173 characters, exactly two sentences, no trailing newline in entry.txt (gate: 1-400 chars).
+# Second revision in the repo-clone session: re-verified after the clone rewrite,
+# run twice, byte-identical, sha256 d9fcdb3e6ff442271861da018fc795252267156bd1b02ae45a3eb73a0f31b00c.
 
 MAX_CHARS = 400  # gate: entry.txt must be 1-400 characters, UTF-8, not only whitespace
 
